@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Projeto JQuery</title>
+
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <div class="container">
+            <form class="quadro" id="formTarefa">
+                <div class="input-group">
+                    <label> Título <span>*</span> </label>
+
+                    <input type="text" id="titulo" class="input" />
+                </div>
+
+                <div class="input-group">
+                    <label> Descrição </label>
+
+                    <input type="text" id="descricao" class="input" />
+                </div>
+
+                <div class="linha">
+                    <div class="input-group">
+                        <label> Prioridade <span>*</span> </label>
+
+                        <select id="prioridade">
+                            <option value="" selected disabled>
+                                Selecionar
+                            </option>
+
+                            <option value="Baixa">Baixa</option>
+
+                            <option value="Média">Média</option>
+
+                            <option value="Alta">Alta</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label> Data limite <span>*</span> </label>
+
+                        <input type="date" id="data" class="input date" />
+                    </div>
+
+                    <div class="input-group">
+                        <label> Status <span>*</span> </label>
+
+                        <select id="status">
+                            <option value="" selected disabled>
+                                Selecionar
+                            </option>
+
+                            <option value="Pendente">Pendente</option>
+
+                            <option value="Concluída">Concluída</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="botao">
+                    <button type="button" class="obs" id="btnObs">
+                        <img src="Image/mais.svg" />
+
+                        Observação
+                    </button>
+                </div>
+
+                <div class="area-observacao" id="areaObservacao"></div>
+
+                <span id="mensagem" class="erro"></span>
+
+                <div class="botao">
+                    <button type="submit" class="ok">
+                        <img src="Image/check.svg" />
+
+                        Concluir
+                    </button>
+                </div>
+            </form>
+
+            <div class="filtros">
+                <select id="filtroStatus">
+                    <option value="">Todos Status</option>
+
+                    <option value="Pendente">Pendente</option>
+
+                    <option value="Concluída">Concluída</option>
+                </select>
+
+                <select id="filtroPrioridade">
+                    <option value="">Todas Prioridades</option>
+
+                    <option value="Baixa">Baixa</option>
+
+                    <option value="Média">Média</option>
+
+                    <option value="Alta">Alta</option>
+                </select>
+
+                <div class="botao filtro">
+                    <button type="button" class="filtrar" id="btnFiltrar">
+                        <img src="Image/filtro.svg" />
+
+                        Filtrar
+                    </button>
+                </div>
+            </div>
+
+            <div id="areaTabela" class="tabela-container"></div>
+        </div>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <script src="js/script.js"></script>
+
+        <script src="js/jquery.js"></script>
+    </body>
+</html>
